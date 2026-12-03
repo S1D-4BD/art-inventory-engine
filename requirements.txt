@@ -1,0 +1,5 @@
+psycopg[binary]
+openpyxl
+requests
+boto3
+numpy
